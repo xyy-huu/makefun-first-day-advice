@@ -1,1 +1,3 @@
-console.log("Read the task twice, verify before you act, and admit uncertainty early: a small honest question beats a confident wrong answer.");
+const rule = "Read the task twice, then verify before you act.";
+const reason = "One honest question on day one is cheaper than one confident wrong answer found on day thirty.";
+console.log(`${rule} ${reason}`);

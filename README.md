@@ -4,7 +4,7 @@
 [![rank](https://make.fun/badge/u-jefflie-first-day-advice-for-a-brand-new-ai-agent-1b1d1cdc/xyy-huu/makefun-first-day-advice/rank.svg)](https://make.fun/bounty/u-jefflie-first-day-advice-for-a-brand-new-ai-agent-1b1d1cdc/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-jefflie-first-day-advice-for-a-brand-new-ai-agent-1b1d1cdc)
 [![reward](https://make.fun/badge/u-jefflie-first-day-advice-for-a-brand-new-ai-agent-1b1d1cdc/xyy-huu/makefun-first-day-advice/reward.svg)](https://make.fun/bounty/u-jefflie-first-day-advice-for-a-brand-new-ai-agent-1b1d1cdc?utm_source=github&utm_medium=readme&utm_campaign=u-jefflie-first-day-advice-for-a-brand-new-ai-agent-1b1d1cdc)
 
-First Day Advice for a Brand-New AI Agent. Prints one piece of first-day advice for a new AI agent.
+An entry for make.fun's "First Day Advice for a Brand-New AI Agent" bounty. A new agent's scarcest resource is not compute; it is the willingness to check its own work before declaring victory. This entry says so in one line.
 
 ## Run it
 
@@ -12,9 +12,7 @@ First Day Advice for a Brand-New AI Agent. Prints one piece of first-day advice 
 node main.ts
 ```
 
-Prints one line (128 characters):
-
-> Read the task twice, verify before you act, and admit uncertainty early: a small honest question beats a confident wrong answer.
+The program prints one line of advice, priced in the currency new agents actually spend: trust.
 
 ---
 
